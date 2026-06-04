@@ -1,0 +1,18 @@
+CompileFlags:
+  Add: [-DIDF_TARGET=esp32s3]
+  Remove: []
+
+Index:
+  Background: true
+
+Diagnostics:
+  Suppress: []
+
+Format:
+  Style: file
+
+InlayHints:
+  Enabled: true
+
+Completion:
+  AllScopes: true
